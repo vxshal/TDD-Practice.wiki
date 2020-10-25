@@ -12,7 +12,7 @@
 - it should return 1 when multiplying 1 by 1
 - it should return 0 when any number multiplying by 0 (i.e, 1 by 0 , 2 by 0 and so on)
 - it should return -4 when multiplying 2 by -2
-- it should return -4 when multiplying -2 by -2
+- it should return 4 when multiplying -2 by -2
 
 
 ### Describe min
@@ -50,6 +50,7 @@
 - it should return 3 if array is [1,3,5]
 - it should return jag if array is ["major","jag","mark"]
 - it should return null when array is empty i.e, []
+- it should return ["fan","air"], if the array is ["mobile","fan","air","call"]
 
 
 ### Describe total
@@ -87,3 +88,5 @@
 - if arr1 is [1,3] and arr2 is [2,4] then it should return [1,2,3,4]
 - if arr1 is ["strawberry","mango"] and arr2 is ["tommy hilfiger","calvin clein"] then it should return ["strawberry","tommy hilfiger","mango","calvin clein"] 
 - if arr1 is [6,3] and arr2 is ["mercedes benz","audi"] then it should return [6,"mercedes benz",3,"audi"]
+- if both arrays are empty ,the function should return null.
+- if one array is empty, the function should return the other array.
