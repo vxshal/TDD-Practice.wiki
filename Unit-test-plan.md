@@ -86,7 +86,7 @@
 ### Describe merge
 
 - if arr1 is [1,3] and arr2 is [2,4] then it should return [1,2,3,4]
-- if arr1 is ["strawberry","mango"] and arr2 is ["tommy hilfiger","calvin clein"] then it should return ["strawberry","tommy hilfiger","mango","calvin clein"] 
+- if arr1 is ["strawberry","mango"] and arr2 is ["tommy hilfiger","calvin klein"] then it should return ["strawberry","tommy hilfiger","mango","calvin klein"] 
 - if arr1 is [6,3] and arr2 is ["mercedes benz","audi"] then it should return [6,"mercedes benz",3,"audi"]
 - if both arrays are empty ,the function should return null.
 - if one array is empty, the function should return the other array.
