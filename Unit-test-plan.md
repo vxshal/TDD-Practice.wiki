@@ -63,7 +63,7 @@
 
 ### Describe average
 
-- it should return 10 if the array is [5,10,15]
+- it should return 10 if the array is [10,10,10]
 - it should return 5 if the array is [2,3,7,8]
 - it should return null if the array is empty
 - it should return 2 if the array is [-2,5,3]
